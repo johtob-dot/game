@@ -1,7 +1,7 @@
 # Project Lantern
 
 Project Lantern is a story-driven video game focused on
-immersive storytelling, exploration, and atmospheric environments.
+immersive storytelling, atmospheric environments.
 
 ## Planned Features
 - Narrative-driven gameplay
