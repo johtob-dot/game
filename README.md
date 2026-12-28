@@ -1,16 +1,46 @@
 # Project Lantern
 
-Project Lantern is a story-driven video game focused on
-immersive storytelling, atmospheric environments.
+Project Lantern is a story-driven video game for Windows, focused on immersive storytelling and atmospheric environments. Nick Cole, a former electrical engineer, breaks out of prison, robs a bank and finds the files of PROJECT LANTERN.
 
-## Planned Features
-- Narrative-driven gameplay
-- Cinematic sequences
-- Character interactions
-- Environmental storytelling
-- Immersive sound design
-- Custom 3D animations
+**Story by HALIM. Developed by JOHTOB.**
 
-## Development Status
-Currently in active development.
+## Download and play
 
+1. Open **Releases** on this page and download `Project-Lantern-1.0.0-Windows.zip` (about 2 GB).
+2. Unpack it and start `Project Lantern.exe`.
+3. Windows may say "Windows protected your PC", because the game is not signed by a company. Choose **More info**, then **Run anyway**.
+
+The first start shows a black screen for up to about 20 seconds while the game loads.
+
+The game starts in full screen. You can change that in Options.
+
+It was tested on Windows 10 with a GeForce GTX 1070 and 16 GB of memory.
+
+## Controls
+
+| Action | Keyboard and mouse | Gamepad |
+| --- | --- | --- |
+| Move | WASD or arrows | Left stick |
+| Sprint | Shift | Press left stick |
+| Crouch | C | B |
+| Use | E | X |
+| Next line | Space | A |
+| Skip a scene | Hold Backspace | Hold Y |
+| Fight | Left mouse button | Right trigger |
+| Block | Right mouse button | Left trigger |
+| Aim | Right mouse button | Left trigger |
+| Shoot | Left mouse button | Right trigger |
+| Reload | R | X |
+| Draw or put away the gun | 1 or H | D-pad up |
+
+## Good to know
+
+- Story One, chapters 1 to 7. English, with subtitles for every line.
+- The game has violence and guns.
+- The voices and the music were made with a computer (Chatterbox, Kokoro, ACE-Step). No real person's voice was copied.
+- Made with Godot Engine, WASD Engine and Blender.
+- The work of others in this game, with its licences, is listed in [CREDITS.md](CREDITS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and in the game under Credits, "Licence texts".
+
+## Copyright
+
+(c) 2026 JOHTOB and HALIM. All rights reserved. You may download and play the game. You may not copy, change, sell or upload it again. The work of others listed in the credits stays under its own licences.
