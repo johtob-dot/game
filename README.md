@@ -38,7 +38,6 @@ It was tested on Windows 10 with a GeForce GTX 1070 and 16 GB of memory.
 - Story One, chapters 1 to 7. English, with subtitles for every line.
 - The game has violence and guns.
 - The voices and the music were made with a computer (Chatterbox, Kokoro, ACE-Step). No real person's voice was copied.
-- Made with Godot Engine, WASD Engine and Blender.
 - The work of others in this game, with its licences, is listed in the game under Credits, "Licence texts".
 
 ## Copyright
