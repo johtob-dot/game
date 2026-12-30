@@ -4,13 +4,13 @@ Project Lantern is a story-driven video game for Windows, focused on immersive s
 
 **Story by HALIM. Developed by JOHTOB.**
 
-## [Download the game for Windows (1.6 GB)](https://github.com/johtob-dot/game/releases/download/v1.0.2/Project-Lantern-1.0.2-Windows.zip)
+## [Download the game for Windows (1.6 GB)](https://github.com/johtob-dot/game/releases/download/v1.0.3/Project-Lantern-1.0.3-Windows.zip)
 
 Do not take the files called "Source code". They do not have the game in them.
 
 ## How to play
 
-1. Click the download link above. The file is called `Project-Lantern-1.0.2-Windows.zip`.
+1. Click the download link above. The file is called `Project-Lantern-1.0.3-Windows.zip`.
 2. Unpack it and start `Project Lantern.exe`.
 3. Windows may say "Windows protected your PC", because the game is not signed by a company. Choose **More info**, then **Run anyway**.
 
